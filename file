@@ -1,0 +1,10 @@
+200 → Success
+
+201 → Created
+
+400 → Bad Request  title:"" or {}
+401 → Unauthorized
+
+404 → Not Found id not found
+
+500 → Server Error mongo crash / failed
