@@ -8,3 +8,5 @@
 404 → Not Found id not found
 
 500 → Server Error mongo crash / failed
+jwt is called authentication after login 
+    
